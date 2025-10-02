@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-06/schema#",
+  "type": "object",
+  "required": ["title", "description", "date"],
+  "properties": {
+    "title": { "type": "string", "minLength": 3, "maxLength": 255 },
+    "description": { "type": "string", "minLength": 3 },
+    "date": { "type": "string", "format": "date-time" }
+  },
+  "additionalProperties": false
+}

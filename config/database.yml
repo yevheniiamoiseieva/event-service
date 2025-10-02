@@ -1,0 +1,15 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  username: <%= ENV["POSTGRES_USER"] %>
+  password: <%= ENV["POSTGRES_PASSWORD"] %>
+  host: db
+  pool: 5
+
+development:
+  <<: *default
+  database: <%= ENV["POSTGRES_DB"] %>
+
+test:
+  <<: *default
+  database: event_service_test

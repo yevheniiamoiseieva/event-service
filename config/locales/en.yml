@@ -1,0 +1,9 @@
+en:
+  errors:
+    event:
+      not_found: "Event not found"
+      already_exists: "Event already exists"
+      validation:
+        title_required: "Title is required and must be at least 3 characters"
+        description_required: "Description is required"
+        date_invalid: "Date must be a valid RFC3339 date/time string"
