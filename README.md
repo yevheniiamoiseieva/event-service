@@ -1,4 +1,4 @@
-# 📅 Event Service (Forum Management API)
+# Event Service (Forum Management API)
 
 ## Overview and Purpose
 
