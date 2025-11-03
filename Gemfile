@@ -45,6 +45,14 @@ group :development, :test do
   gem "brakeman", require: false
 
   gem "rubocop-rails-omakase", require: false
+  gem 'rspec'
+  gem 'byebug'
+  gem 'rake'
+  gem 'webmock'
+  gem 'shoulda-matchers'
+  gem 'faker'
+  gem 'factory_bot_rails'
+  gem 'rspec-rails'
 end
 
 

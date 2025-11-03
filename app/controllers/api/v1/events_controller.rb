@@ -96,7 +96,6 @@ module Api
       end
 
       private
--
       def set_raw_data
         @raw_data = JSON.parse(request.body.read, symbolize_names: true)
       rescue JSON::ParserError

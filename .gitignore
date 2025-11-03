@@ -31,7 +31,6 @@
 
 # Ignore master key for decrypting credentials and more.
 /config/master.key
-# Ignore node_modules (если используешь Webpacker / jsbundling)
 node_modules/
 
 # Ignore Yarn / NPM lock files if needed
